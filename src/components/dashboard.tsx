@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import {
   ArrowRight, BookOpen, CalendarDays, Check, ChevronRight, Flame,
   GraduationCap, Headphones, Home, Layers3, MessageCircle, Settings2,
-  Sparkles, Star, Target, Trophy, Zap,
+  Sparkles, Target, Trophy, Zap,
 } from "lucide-react";
 
 const STORAGE_KEY = "nihongo-journey-demo-progress";
