@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowLeft, ArrowRight, Check, ChevronLeft, RotateCcw, Volume2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ChevronLeft, RotateCcw } from "lucide-react";
 import { hiragana } from "@/data/hiragana";
 
 const STORAGE_KEY = "nihongo-journey-demo-progress";
@@ -128,7 +128,7 @@ export default function HiraganaLesson() {
             <h2>{correctCount === 5 ? "すばらしい！ Excellent work!" : "Good effort. Keep practicing!"}</h2>
             <p>You have met the five Japanese vowel characters. Try to recognize them again without looking at the answers.</p>
             <div className="result-kana">{hiragana.map((item) => <span key={item.character}><strong>{item.character}</strong><small>{item.romaji}</small></span>)}</div>
-            <div className="result-reward"><span>✦</span><div><strong>{saved ? "Lesson already completed" : "+50 XP earned"}</strong><small>{saved ? "Your progress is saved on this device." : "First lesson milestone · saved on this device"}</small></div></div>
+            <div className="result-reward"><span>✦</span><div><strong>{saved ? "Progress saved" : "50 XP available"}</strong><small>{saved ? "Your progress is saved on this device." : "Save this lesson to record your first milestone."}</small></div></div>
             <button className="button button-primary result-button" onClick={finishLesson}>{saved ? "Update progress" : "Save lesson progress"} <ArrowRight size={16}/></button>
             <button className="restart-button" onClick={restart}><RotateCcw size={14}/> Practice again</button>
             <Link className="back-link result-back" href="/">Return to dashboard <ChevronLeft size={15}/></Link>
