@@ -1,10 +1,19 @@
 # 日本語 Journey — Japanese Language Learning App
 
-A gamified Japanese-learning platform for absolute beginners, designed to grow from kana foundations to advanced JLPT preparation.
+A gamified Japanese-learning platform for absolute beginners, designed to grow from kana foundations to advanced JLPT preparation. The initial frontend foundation is available on the `feat/initial-learning-app` branch.
 
 ## Product vision
 
 Help learners build lasting Japanese skills through structured lessons, active recall, spaced repetition, practical exercises, and an AI tutor—while making progress visible and motivating.
+
+## Current starter experience
+
+- Responsive learning dashboard and academic-inspired rank display.
+- Interactive five-vowel Hiragana lesson with answer feedback.
+- Browser-local demo XP and lesson completion tracking.
+- Practice landing page and beginner module roadmap.
+
+Authentication, database-backed profiles, AI tutoring, and production progress synchronization are planned but not implemented.
 
 ## Core experience
 
@@ -25,7 +34,7 @@ These systems are tracked independently. The school-stage ranks are a motivation
 ## Planned technology
 
 - Next.js + TypeScript
-- Tailwind CSS and shadcn/ui
+- Responsive custom CSS design system (Tailwind/shadcn not yet added)
 - Neon PostgreSQL and Neon Auth
 - OpenAI API with server-side AI routes
 - Vercel deployment
@@ -43,7 +52,22 @@ Technology choices will be validated during implementation before production cre
 
 ## Local development
 
-The application scaffold is being built. Setup instructions will be added once the runnable app and dependency versions are committed.
+Requirements: Node.js 20.9 or newer and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000. Useful checks:
+
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
+
+The current lesson stores demo progress in this browser's localStorage. It is not account-backed and will not sync across devices. Authentication, database persistence, AI tutoring, and production user data are not implemented yet.
 
 ## Development principles
 

@@ -1,14 +1,14 @@
 # Project progress
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 Use this file as the source of truth for implementation progress. Update it in the same pull request as the work it describes.
 
 ## Current status
 
-<badge>Planning / repository initialized</badge>
+**Frontend foundation implemented on `feat/initial-learning-app`; validation and backend integration remain outstanding.**
 
-The GitHub repository was empty when work began. Initial product and architecture documentation is now being added. No runnable application, authentication, database, AI integration, or deployment has been implemented yet.
+The repository now contains a Next.js App Router application with a responsive dashboard, an interactive five-vowel Hiragana lesson, a practice landing page, local demo progress storage, deployment configuration, and a GitHub Actions validation workflow. This is a frontend starter, not a production-ready multi-user service.
 
 ## Milestones
 
@@ -16,15 +16,31 @@ The GitHub repository was empty when work began. Initial product and architectur
 - [x] Product direction documented
 - [x] Academic-inspired ranks defined separately from JLPT
 - [x] Initial roadmap and architecture documented
-- [ ] Runnable application scaffold
-- [ ] Dashboard and navigation
-- [ ] First interactive Hiragana lesson
+- [x] Next.js application scaffold and core routes committed
+- [x] Responsive dashboard and navigation implemented
+- [x] First interactive Hiragana lesson implemented
+- [x] Demo progress and XP persistence in browser storage
+- [x] Vercel framework/build configuration added
+- [x] GitHub Actions validation workflow added
+- [ ] Install dependencies and verify typecheck, lint, and production build
+- [ ] Add automated unit and end-to-end tests
 - [ ] Authentication and database
-- [ ] User-specific progress
+- [ ] User-specific server-side progress
 - [ ] Flashcards and spaced repetition
-- [ ] AI tutor
-- [ ] Automated tests and CI
-- [ ] Production deployment
+- [ ] AI tutor and curated knowledge base
+- [ ] Production deployment and smoke test
+
+## Validation status
+
+The source was committed through the GitHub integration. A local install/build could not be run in the current execution environment because outbound access to GitHub is unavailable. The CI workflow is configured to run type checking, linting, and a production build on pushes to `main` and pull requests; these checks have not yet reported a result for this branch.
+
+## Important implementation boundaries
+
+- Browser localStorage is demo-only and is not secure, synchronized, or shared between devices.
+- There is no authentication, database, AI provider integration, or production user data persistence yet.
+- XP is awarded once for the first saved completion of the starter lesson.
+- The current rank display is illustrative; real promotion requires a mastery rubric and persisted assessment data.
+- Disabled/coming-soon modules are not implemented features.
 
 ## Definition of done
 
@@ -34,6 +50,7 @@ The GitHub repository was empty when work began. Initial product and architectur
 - [ ] Relevant automated tests pass
 - [ ] Manual acceptance criteria are verified
 - [ ] Documentation and this checklist are updated
+- [ ] Preview deployment and production environment are verified
 
 ## Notes and decisions
 
