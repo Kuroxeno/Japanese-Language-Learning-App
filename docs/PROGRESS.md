@@ -26,7 +26,7 @@ The repository now contains a Next.js App Router application with a responsive d
 - [ ] Add automated unit and end-to-end tests
 - [x] Initial PostgreSQL schema and Neon connection layer committed
 - [ ] Configure Neon connection strings and apply the initial migration
-- [ ] Authentication and database-backed user identity
+- [x] Initial Neon PostgreSQL schema and server-only connection module committed\n- [x] Pooled runtime and direct migration environment variables documented\n- [ ] Add real Neon credentials to local and Vercel environments\n- [ ] Apply baseline SQL and verify tables/seeds in Neon\n- [ ] Authentication and database-backed user identity-backed user identity
 - [ ] User-specific server-side progress
 - [ ] Flashcards and spaced repetition
 - [ ] AI tutor and curated knowledge base
@@ -34,7 +34,7 @@ The repository now contains a Next.js App Router application with a responsive d
 
 ## Validation status
 
-The source was committed through the GitHub integration. A local install/build could not be run in the current execution environment because outbound access to GitHub is unavailable. The CI workflow is configured to run type checking, linting, and a production build on pushes to `main` and pull requests; these checks have not yet reported a result for this branch.
+The source was committed through the GitHub integration. Neon connection and migration execution remain pending user-provided environment configuration. A local install/build could not be run in the current execution environment because outbound access to GitHub is unavailable. The CI workflow is configured to run type checking, linting, and a production build on pushes to `main` and pull requests; these checks have not yet reported a result for this branch.
 
 ## Important implementation boundaries
 
