@@ -22,6 +22,12 @@ Versions and provider capabilities must be checked when the runnable scaffold is
 5. Server reads/writes PostgreSQL or calls the AI provider.
 6. Response returns only the data needed by the client.
 
+## Database implementation
+
+The first Neon schema is defined in `src/db/schema.ts` with a checked-in SQL baseline at `drizzle/0000_initial_schema.sql`. Runtime queries use a lazy, server-only `pg` pool and Drizzle instance from `src/db/index.ts`. Configure `DATABASE_URL` with Neon's pooled endpoint for application traffic and `DATABASE_URL_UNPOOLED` with the direct endpoint for schema operations. See `docs/DATABASE.md` for setup. Never commit credentials.
+
+The schema stores provider-issued stable user IDs and keeps school-inspired rank progression separate from JLPT progress. The baseline includes identity/profile, curriculum, lesson completion, vocabulary, kanji, grammar, flashcard scheduling, quiz attempts, XP ledger, daily activity, achievements, AI conversation history, and rank-promotion history.
+
 ## Data domains
 
 Initial logical entities:
