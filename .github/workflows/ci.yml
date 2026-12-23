@@ -13,6 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # No package-lock.json is committed yet. Enable npm caching after one is added.
       # This repository does not yet contain a committed npm lockfile.
       # Do not enable setup-node's npm cache until package-lock.json is committed.
       - name: Install dependencies
