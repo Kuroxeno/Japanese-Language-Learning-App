@@ -50,6 +50,10 @@ Technology choices will be validated during implementation before production cre
 - [Roadmap](docs/ROADMAP.md)
 - [Progress checklist](docs/PROGRESS.md)
 
+## Database setup
+
+See [docs/DATABASE.md](docs/DATABASE.md) for Neon pooled/direct connection setup and schema migration instructions. Copy `.env.example` to `.env.local`; never commit real database credentials.
+
 ## Local development
 
 Requirements: Node.js 20.9 or newer and npm.
